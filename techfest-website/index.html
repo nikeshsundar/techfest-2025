@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2025 - Innovation & Technology Summit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hidden checkboxes for CSS-only interactions -->
+    <input type="checkbox" id="mobile-menu-toggle" class="hidden-checkbox">
+    <input type="checkbox" id="registration-modal-toggle" class="hidden-checkbox">
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container">
+            <div class="nav__brand">
+                <span class="nav__logo">TechFest 2025</span>
+            </div>
+            <div class="nav__menu" id="navMenu">
+                <a href="#hero" class="nav__link">Home</a>
+                <a href="#about" class="nav__link">About</a>
+                <a href="#speakers" class="nav__link">Speakers</a>
+                <a href="#schedule" class="nav__link">Schedule</a>
+                <a href="#registration" class="nav__link">Register</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </div>
+            <div class="nav__cta">
+                <label for="registration-modal-toggle" class="btn btn--primary nav__btn">Register Now</label>
+            </div>
+            <label for="mobile-menu-toggle" class="nav__toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">TechFest 2025</h1>
+                <p class="hero__subtitle">Innovation & Technology Summit</p>
+                <p class="hero__description">Join us for a day of innovation, learning, and networking with industry experts and technology enthusiasts.</p>
+                
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">500</span>
+                        <span class="hero__stat-label">Max Attendees</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">234</span>
+                        <span class="hero__stat-label">Registered</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">7</span>
+                        <span class="hero__stat-label">Sessions</span>
+                    </div>
+                </div>
+
+                <div class="hero__actions">
+                    <label for="registration-modal-toggle" class="btn btn--primary btn--lg">Register Now</label>
+                    <a href="#schedule" class="btn btn--outline btn--lg">View Schedule</a>
+                </div>
+            </div>
+            
+            <div class="hero__details">
+                <div class="hero__detail">
+                    <span class="hero__detail-label">Date</span>
+                    <span class="hero__detail-value">December 15, 2025</span>
+                </div>
+                <div class="hero__detail">
+                    <span class="hero__detail-label">Time</span>
+                    <span class="hero__detail-value">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hero__detail">
+                    <span class="hero__detail-label">Venue</span>
+                    <span class="hero__detail-value">SRM Institute of Science & Technology<br>Main Auditorium, KTR Campus</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about__header">
+                <h2 class="about__title">Event Highlights</h2>
+                <p class="about__subtitle">What Makes TechFest 2025 Special</p>
+            </div>
+            
+            <div class="about__grid">
+                <div class="about__card">
+                    <div class="about__card-icon">🎯</div>
+                    <h3 class="about__card-title">Industry Expert Keynotes</h3>
+                    <p class="about__card-description">Learn from leading technology professionals and industry pioneers.</p>
+                </div>
+                <div class="about__card">
+                    <div class="about__card-icon">🛠️</div>
+                    <h3 class="about__card-title">Hands-on Workshops</h3>
+                    <p class="about__card-description">Practical workshops on AI, Web Development, and Mobile Apps.</p>
+                </div>
+                <div class="about__card">
+                    <div class="about__card-icon">🚀</div>
+                    <h3 class="about__card-title">Startup Showcase</h3>
+                    <p class="about__card-description">Discover innovative startups and breakthrough solutions.</p>
+                </div>
+                <div class="about__card">
+                    <div class="about__card-icon">🤝</div>
+                    <h3 class="about__card-title">Networking Sessions</h3>
+                    <p class="about__card-description">Connect with like-minded professionals and expand your network.</p>
+                </div>
+                <div class="about__card">
+                    <div class="about__card-icon">📱</div>
+                    <h3 class="about__card-title">Tech Exhibitions</h3>
+                    <p class="about__card-description">Explore cutting-edge technologies and innovative products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="speakers">
+        <div class="container">
+            <div class="speakers__header">
+                <h2 class="speakers__title">Featured Speakers</h2>
+                <p class="speakers__subtitle">Learn from Industry Experts</p>
+            </div>
+            
+            <div class="speakers__grid">
+                <div class="speaker__card">
+                    <div class="speaker__card-content">
+                        <h3 class="speaker__name">Dr. Sarah</h3>
+                        <p class="speaker__title">AI Research Director</p>
+                        <p class="speaker__company">TechCorp International</p>
+                        <p class="speaker__bio">Leading expert in artificial intelligence with 15+ years of experience</p>
+                        <div class="speaker__expertise">
+                            <span class="expertise-tag">Artificial Intelligence</span>
+                            <span class="expertise-tag">Machine Learning</span>
+                            <span class="expertise-tag">Data Science</span>
+                        </div>
+                        <div class="speaker__details">
+                            <p>Leading expert in artificial intelligence with 15+ years of experience in machine learning, neural networks, and data science. She has published over 50 research papers and holds multiple patents in AI technology.</p>
+                            <ul>
+                                <li>PhD in Computer Science from MIT</li>
+                                <li>Author of "AI for the Future"</li>
+                                <li>Named in Forbes 30 Under 30</li>
+                                <li>TEDx Speaker with 2M+ views</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="speaker__card">
+                    <div class="speaker__card-content">
+                        <h3 class="speaker__name">Sajjaad Khader</h3>
+                        <p class="speaker__title">Senior Software Engineer</p>
+                        <p class="speaker__company">Google</p>
+                        <p class="speaker__bio">Full-stack developer and cloud architecture specialist</p>
+                        <div class="speaker__expertise">
+                            <span class="expertise-tag">Cloud Computing</span>
+                            <span class="expertise-tag">Software Architecture</span>
+                            <span class="expertise-tag">DevOps</span>
+                        </div>
+                        <div class="speaker__details">
+                            <p>Full-stack developer and cloud architecture specialist with expertise in building scalable applications. Currently leading the development of next-generation cloud services at Google.</p>
+                            <ul>
+                                <li>10+ years at Google</li>
+                                <li>Architect of Google Cloud Platform</li>
+                                <li>Open source contributor</li>
+                                <li>Certified Kubernetes Expert</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="speaker__card">
+                    <div class="speaker__card-content">
+                        <h3 class="speaker__name">Achina Mayya</h3>
+                        <p class="speaker__title">Startup Founder</p>
+                        <p class="speaker__company">InnovateTech</p>
+                        <p class="speaker__bio">Serial entrepreneur and youtuber </p>
+                        <div class="speaker__expertise">
+                            <span class="expertise-tag">Entrepreneurship</span>
+                            <span class="expertise-tag">Innovation</span>
+                            <span class="expertise-tag">Product Strategy</span>
+                        </div>
+                        <div class="speaker__details">
+                            <p>Serial entrepreneur and technology innovation leader who has founded three successful startups. Passionate about using technology to solve real-world problems.</p>
+                            <ul>
+                                <li>3 successful exits</li>
+                                <li>Featured in Entrepreneur Magazine</li>
+                                <li>Angel investor</li>
+                                <li>Women in Tech Award winner</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="schedule__header">
+                <h2 class="schedule__title">Event Schedule</h2>
+                <p class="schedule__subtitle">December 15, 2025 - Full Day Program</p>
+            </div>
+            
+            <div class="schedule__timeline">
+                <div class="timeline__item">
+                    <div class="timeline__time">9:00 AM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Registration & Welcome</h3>
+                        <p class="timeline__description">Check-in, welcome kit distribution, and breakfast</p>
+                        <span class="timeline__duration">60 minutes</span>
+                        <div class="timeline__details">
+                            <p>Start your TechFest journey with a warm welcome! Collect your badge, welcome kit, and enjoy a networking breakfast with fellow attendees. Perfect opportunity to make new connections before the main event begins.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">10:00 AM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Opening Keynote</h3>
+                        <p class="timeline__description">The Future of Artificial Intelligence in Business</p>
+                        <p class="timeline__speaker">Dr. Sarah </p>
+                        <span class="timeline__duration">45 minutes</span>
+                        <div class="timeline__details">
+                            <p>Dr. Sarah will explore how artificial intelligence is transforming business operations, decision-making processes, and customer experiences. Learn about practical AI implementations and future trends.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">11:00 AM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Panel Discussion</h3>
+                        <p class="timeline__description">Emerging Technologies: Blockchain, IoT, and Beyond</p>
+                        <p class="timeline__speaker">Industry Panel</p>
+                        <span class="timeline__duration">60 minutes</span>
+                        <div class="timeline__details">
+                            <p>Join industry experts as they discuss the latest developments in Blockchain, IoT, and other cutting-edge technologies. Interactive Q&A session included for audience participation.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">12:30 PM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Lunch & Networking</h3>
+                        <p class="timeline__description">Networking lunch with exhibitors and sponsors</p>
+                        <span class="timeline__duration">90 minutes</span>
+                        <div class="timeline__details">
+                            <p>Enjoy a delicious lunch while networking with exhibitors, sponsors, and fellow attendees. Great opportunity to explore tech exhibitions and discover innovative products.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">2:00 PM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Workshop Sessions</h3>
+                        <p class="timeline__description">Hands-on workshops on AI, Web Development, and Mobile Apps</p>
+                        <p class="timeline__speaker">Technical Experts</p>
+                        <span class="timeline__duration">120 minutes</span>
+                        <div class="timeline__details">
+                            <p>Choose from three hands-on workshops: AI & Machine Learning Basics, Modern Web Development with React, or Mobile App Development with Flutter. All skill levels welcome!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">4:30 PM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Startup Showcase</h3>
+                        <p class="timeline__description">Innovative startups presenting their solutions</p>
+                        <p class="timeline__speaker">Startup Founders</p>
+                        <span class="timeline__duration">60 minutes</span>
+                        <div class="timeline__details">
+                            <p>Watch innovative startups pitch their groundbreaking solutions. From fintech to healthcare tech, see how entrepreneurs are solving real-world problems with technology.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline__item">
+                    <div class="timeline__time">5:30 PM</div>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Closing Ceremony</h3>
+                        <p class="timeline__description">Awards, networking, and closing remarks</p>
+                        <p class="timeline__speaker">Event Organizers</p>
+                        <span class="timeline__duration">30 minutes</span>
+                        <div class="timeline__details">
+                            <p>Celebrate the day with awards recognition, closing remarks, and final networking opportunities. Don't forget to collect your certificate of participation!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="registration">
+        <div class="container">
+            <div class="registration__header">
+                <h2 class="registration__title">Registration</h2>
+                <p class="registration__subtitle">Choose Your Pass - Limited Seats Available</p>
+            </div>
+            
+            <div class="registration__grid">
+                <div class="registration__card">
+                    <div class="registration__card-header">
+                        <h3 class="registration__card-title">Student Pass</h3>
+                        <div class="registration__card-price">
+                            <span class="registration__card-currency">₹</span>
+                            <span class="registration__card-amount">499</span>
+                            <span class="registration__card-original">₹1,499</span>
+                        </div>
+                        <p class="registration__card-note">Valid student ID required</p>
+                    </div>
+                    <div class="registration__card-features">
+                        <div class="registration__feature">All sessions access</div>
+                        <div class="registration__feature">Lunch included</div>
+                        <div class="registration__feature">Welcome kit</div>
+                        <div class="registration__feature">Certificate of participation</div>
+                    </div>
+                    <label for="registration-modal-toggle" class="btn btn--primary btn--full-width registration__btn">Register Now</label>
+                </div>
+                
+                <div class="registration__card registration__card--featured">
+                    <div class="registration__card-badge">Most Popular</div>
+                    <div class="registration__card-header">
+                        <h3 class="registration__card-title">Professional Pass</h3>
+                        <div class="registration__card-price">
+                            <span class="registration__card-currency">₹</span>
+                            <span class="registration__card-amount">1,499</span>
+                            <span class="registration__card-original">₹3,999</span>
+                        </div>
+                        <p class="registration__card-note">Best value for professionals</p>
+                    </div>
+                    <div class="registration__card-features">
+                        <div class="registration__feature">All sessions access</div>
+                        <div class="registration__feature">VIP networking</div>
+                        <div class="registration__feature">Premium lunch</div>
+                        <div class="registration__feature">Workshop materials</div>
+                        <div class="registration__feature">1-year platform access</div>
+                    </div>
+                    <label for="registration-modal-toggle" class="btn btn--primary btn--full-width registration__btn">Register Now</label>
+                </div>
+            </div>
+            
+            <div class="registration__countdown">
+                <h3>Registration closes in:</h3>
+                <div class="countdown" id="countdown">
+                    <div class="countdown__item">
+                        <span class="countdown__number">74</span>
+                        <span class="countdown__label">Days</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number">07</span>
+                        <span class="countdown__label">Hours</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number">23</span>
+                        <span class="countdown__label">Minutes</span>
+                    </div>
+                    <div class="countdown__item">
+                        <span class="countdown__number">45</span>
+                        <span class="countdown__label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact__header">
+                <h2 class="contact__title">Contact Us</h2>
+                <p class="contact__subtitle">Get in touch for more information</p>
+            </div>
+            
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact__detail">
+                        <h3>Event Information</h3>
+                        <p>info@techfest2025.com</p>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact__detail">
+                        <h3>Venue Location</h3>
+                        <p>SRM Institute of Science & Technology</p>
+                        <p>Kattankulathur, Chennai</p>
+                        <p>Tamil Nadu, India</p>
+                    </div>
+                    <div class="contact__social">
+                        <h3>Follow Us</h3>
+                        <div class="social__links">
+                            <a href="#" class="social__link" target="_blank">LinkedIn</a>
+                            <a href="#" class="social__link" target="_blank">Twitter</a>
+                            <a href="#" class="social__link" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact__form">
+                    <form class="form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="">Select Inquiry Type</option>
+                                <option value="general">General Information</option>
+                                <option value="registration">Registration Help</option>
+                                <option value="sponsorship">Sponsorship</option>
+                                <option value="speakers">Speaker Information</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div class="modal" id="registrationModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Register for TechFest 2025</h3>
+                <label for="registration-modal-toggle" class="modal__close">×</label>
+            </div>
+            <div class="modal__body">
+                <form class="form" id="registrationForm">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control" id="passType" required>
+                            <option value="">Select Pass Type</option>
+                            <option value="student">Student Pass - ₹499</option>
+                            <option value="professional">Professional Pass - ₹1,499</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Organization/Institution" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="3" placeholder="Any special requirements or dietary restrictions?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Complete Registration</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3 class="footer__title">TechFest 2025</h3>
+                    <p class="footer__tagline">Innovation & Technology Summit</p>
+                </div>
+                <div class="footer__info">
+                    <p>&copy; 2025 SRM Institute of Science & Technology. All rights reserved.</p>
+                    <p>Organized by Department of Computer Science & Engineering</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
